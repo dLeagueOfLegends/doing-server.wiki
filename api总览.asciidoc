@@ -1,12 +1,14 @@
 #####
 说明：1和2号接口的整个提交内容用aes加密
 
-1. 用户注册接口（用aes加密）：
+1. 用户注册接口（用aes加密）：  
+
 url:/do/gi 
 method:POST
 request-data:
 {
-	nickName : "xxx",
+	nickName : "xxx",  
+
 	sex : 0|1,   //0-女， 1-男
 	age : 21,
 	occupation : "xxx"
