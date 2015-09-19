@@ -10,8 +10,7 @@ request-data:
    sex : 0|1,   //0-女， 1-男  
 	age : 21,  
 	occupation : "xxx"  
-	imei : "xxx"  
-	serialCode : "xxx" //运营商相关号  
+	serialCode : "xxx" //设备相关信息算出的md5  
 }
 </pre></code>
 response-data:  
