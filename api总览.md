@@ -1,6 +1,6 @@
 #####  
-说明：1和2号接口的整个提交内容用aes加密  
-1. 用户注册接口（用aes加密）：  
+**说明：1和2号接口的整个提交内容用aes加密**  
++ **1.  用户注册接口（用aes加密）：**  
 url:/do/gi 
 method:POST  
 request-data:  
@@ -23,12 +23,12 @@ response-data:
 			password : "xxx",  //用户全局唯一ID对应的密码，可用于环信聊天  
 			userSerial : "xxx",  //用户imei等设备信息生成的用户标示串  
 			token : "xxx"  //以后调用api均要提供该token  
-			expire : 7200  //token的过期时间单位s（需要在过期时间前通过/user/tk接口重新获取token）  
+			expire : 7200  //token的过期时间单位s（需要在过期时间前通过/do/ke接口重新获取token）  
 		}  
 	statusText : "ok"  
     }  
 </pre></code>
-2.  用户重新获取token（用aes加密）：  
++ **2.  用户重新获取token（用aes加密）：**  
 url:/do/ke  
 method:POST  
 request-data:  
@@ -49,7 +49,7 @@ response-data:
 	statusText : "ok"  
 }  
 </pre></code>
-3. 发布状态接口：  
++ **3. 发布状态接口：**  
 url:/doing/pub  
 method:POST  
 request-data:  
