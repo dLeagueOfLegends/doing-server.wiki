@@ -1,4 +1,4 @@
 Welcome to the doing-server wiki!
 ***
-1. api总览
++ [api总览](https://github.com/dLeagueOfLegends/doing-server/wiki/api%E6%80%BB%E8%A7%88)
 
