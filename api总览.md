@@ -19,8 +19,7 @@ response-data:
 	status : 200,  
 	data : {  
 			userId : "xxx",  //用户全局唯一ID，可用于环信聊天  
-			password : "xxx",  //用户全局唯一ID对应的密码，可用于环信聊天  
-			userSerial : "xxx",  //用户imei等设备信息生成的用户标示串  
+			password : "xxx",  //用户全局唯一ID对应的密码，可用于环信聊天   
 			token : "xxx"  //以后调用api均要提供该token  
 			expire : 7200  //token的过期时间单位s（需要在过期时间前通过/do/ke接口重新获取token）  
 		}  
