@@ -11,9 +11,9 @@ request-data:
    data : {    // 整个data的json进行aes加密对加密的byte生成base64
         nickName : "xxx",   
         sex : 0|1,   //0-女， 1-男  
-	age : 21,  
-	occupation : "xxx"  
-	deviceCode : "xxx" //设备相关信息算出的md5  
+        age : 21,  
+        occupation : "xxx"  
+        deviceCode : "xxx" //设备相关信息算出的md5  
     }
 }
 </pre></code>
