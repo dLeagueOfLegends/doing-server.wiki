@@ -74,3 +74,121 @@ response-data:
 	statusText : "ok"  
 }  
 </pre></code>
++ **4. 用户信息获取接口：**  
+url: /userinfo/get
+method: GET
+request-param:
+<pre><code>
+{  
+	userId : "xxx",  //注册接口返回的用户全局唯一ID  
+	token : "XXXX"  
+}  
+</pre></code>
+response-data:
+<pre><code>
+{  
+	status : 200    
+	data : {  
+		nickName : "xxx",  
+		sex : 0|1,   //0-女， 1-男  
+		age : 21,  
+		occupation : "xxx"  
+	}  
+	statusText : "ok"  
+}
+</pre></code>
++ **5. 用户信息保存接口：** 
+url: /userinfo/save
+method: POST
+request-data:
+<pre><code>
+{  
+	user: {  
+		nickName : "xxx",  
+		sex : 0|1,   //0-女， 1-男  
+		age : 21,  
+		occupation : "xxx"  
+	}  
+}
+</pre></code>
+response-data:
+<pre><code>
+{  
+	status : 200    
+	data : {}  
+	statusText : "ok"  
+}
+</pre></code>
++ **6. 获取全网在干嘛列表：**
+url: /doing/global/list
+method: GET
+request-param:
+<pre><code>
+{  
+	userId : "xxx",  //注册接口返回的用户全局唯一ID  
+	token : "XXXX"  
+}
+</pre></code>
+response-data:
+<pre><code>
+{  
+	status : 200    
+	data : {  
+		allCount: '' //所有状态的总数  
+		list: [  
+			{  
+				user: {  //该状态所属的用户的用户信息  
+					userId: 'xxx', //该状态所属的用户id  
+					nickName: 'xxx', //该状态所属的用户名  
+					sex : 0|1,   //0-女， 1-男  
+					age : 21,  
+					occupation : "xxx"  
+				},  
+				message : "xxxx",   //状态内容，用aes加密  
+				device : "iphone", //用户发布消息的手机设备  
+				position : "xxx", //用户位置  
+				imgCount : 2 , //上传的图片数量  
+				imgList: [  
+					url1, url2 ... //图片的地址列表  
+				]  
+			},  
+			.....  
+		]  
+	}  
+	statusText : "ok"  
+}
+</pre></code>
++ **7. 获取切词匹配后的在干嘛列表（点击右上角的提示数字进入）：**
+url: /doing/fit/list
+method: GET
+request-param:
+<pre><code>
+{  
+	doingId: "xx"  
+	token : "XXXX"  
+}
+</pre></code>
+response-data:
+<pre><code>
+{  
+	status : 200    
+	data : {  
+		allCount: '' //所有状态的总数,主要考虑到做成翻页  
+		list: [  
+			{  
+				user: {  //该状态所属的用户的用户信息  
+					userId: 'xxx', //该状态所属的用户id  
+					nickName: 'xxx', //该状态所属的用户名  
+					sex : 0|1,   //0-女， 1-男  
+					age : 21,  
+					occupation : "xxx"  
+				},  
+				message : "xxxx",   //状态内容，用aes加密  
+				doingId: "xx" //该状态的id  
+			},  
+			.....  
+		]  
+	}  
+	statusText : "ok"  
+}
+</pre></code>
