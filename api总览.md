@@ -75,16 +75,16 @@ response-data:
 }  
 </pre></code>
 + **4. 用户信息获取接口：**  
-url: /userinfo/get
-method: GET
-request-param:
+url: /userinfo/get  
+method: GET  
+request-param:  
 <pre><code>
 {  
 	userId : "xxx",  //注册接口返回的用户全局唯一ID  
 	token : "XXXX"  
 }  
 </pre></code>
-response-data:
+response-data:  
 <pre><code>
 {  
 	status : 200    
@@ -98,9 +98,9 @@ response-data:
 }
 </pre></code>
 + **5. 用户信息保存接口：** 
-url: /userinfo/save
-method: POST
-request-data:
+url: /userinfo/save  
+method: POST  
+request-data:  
 <pre><code>
 {  
 	user: {  
@@ -111,7 +111,7 @@ request-data:
 	}  
 }
 </pre></code>
-response-data:
+response-data:  
 <pre><code>
 {  
 	status : 200    
@@ -120,16 +120,16 @@ response-data:
 }
 </pre></code>
 + **6. 获取全网在干嘛列表：**
-url: /doing/global/list
-method: GET
-request-param:
+url: /doing/global/list  
+method: GET  
+request-param:  
 <pre><code>
 {  
 	userId : "xxx",  //注册接口返回的用户全局唯一ID  
 	token : "XXXX"  
 }
 </pre></code>
-response-data:
+response-data:  
 <pre><code>
 {  
 	status : 200    
@@ -159,16 +159,16 @@ response-data:
 }
 </pre></code>
 + **7. 获取切词匹配后的在干嘛列表（点击右上角的提示数字进入）：**
-url: /doing/fit/list
-method: GET
-request-param:
+url: /doing/fit/list  
+method: GET  
+request-param:  
 <pre><code>
 {  
 	doingId: "xx"  
 	token : "XXXX"  
 }
 </pre></code>
-response-data:
+response-data:  
 <pre><code>
 {  
 	status : 200    
