@@ -97,7 +97,7 @@ response-data:
 	statusText : "ok"  
 }
 </pre></code>
-+ **5. 用户信息保存接口：** 
++ **5. 用户信息保存接口：**   
 url: /userinfo/save  
 method: POST  
 request-data:  
@@ -119,7 +119,7 @@ response-data:
 	statusText : "ok"  
 }
 </pre></code>
-+ **6. 获取全网在干嘛列表：**
++ **6. 获取全网在干嘛列表：**  
 url: /doing/global/list  
 method: GET  
 request-param:  
@@ -158,7 +158,7 @@ response-data:
 	statusText : "ok"  
 }
 </pre></code>
-+ **7. 获取切词匹配后的在干嘛列表（点击右上角的提示数字进入）：**
++ **7. 获取切词匹配后的在干嘛列表（点击右上角的提示数字进入）：**  
 url: /doing/fit/list  
 method: GET  
 request-param:  
