@@ -33,10 +33,8 @@ url:/do/ke
 method:POST  
 request-data:  
 <pre><code>
-{  
-	userId : "xxx",  //注册接口返回的用户全局唯一ID  
-	password : "xxx",  //注册接口返回的用户全局唯一ID对应的密码  
-}  
+userId : "xxx",  //注册接口返回的用户全局唯一ID  
+password : "xxx",  //注册接口返回的用户全局唯一ID对应的密码  
 </pre></code>
 response-data:  
 <pre><code>
@@ -54,13 +52,12 @@ url:/doing/pub
 method:POST  
 request-data:  
 <pre><code>
-{  
-	userId : "xxx",  //注册接口返回的用户全局唯一ID  
-	message : "xxxx",   //状态内容，用aes加密  
-	token : "XXXX",  
-	img1 : ..  
-	img2 : .. //图片内容  
-}  
+userId : "xxx",  //注册接口返回的用户全局唯一ID  
+message : "xxxx",   //状态内容，用aes加密  
+token : "XXXX",  
+imgCount : 2, //状态的图片数量  
+img1 : ..  
+img2 : .. //图片内容  
 </pre></code>
 response-data:  
 <pre><code>
@@ -77,10 +74,8 @@ url: /userinfo/get
 method: GET  
 request-param:  
 <pre><code>
-{  
-	userId : "xxx",  //注册接口返回的用户全局唯一ID  
-	token : "XXXX"  
-}  
+userId : "xxx",  //注册接口返回的用户全局唯一ID  
+token : "XXXX"  
 </pre></code>
 response-data:  
 <pre><code>
@@ -100,14 +95,13 @@ url: /userinfo/save
 method: POST  
 request-data:  
 <pre><code>
-{  
-	user: {  
-		nickName : "xxx",  
-		sex : 0|1,   //0-女， 1-男  
-		age : 21,  
-		occupation : "xxx"  
-	}  
-}
+user: {  
+    userId : "xxx",  
+    nickName : "xxx",  
+    sex : 0|1,   //0-女， 1-男  
+    age : 21,  
+    occupation : "xxx"  
+}  
 </pre></code>
 response-data:  
 <pre><code>
@@ -122,10 +116,8 @@ url: /doing/global/list
 method: GET  
 request-param:  
 <pre><code>
-{  
-	userId : "xxx",  //注册接口返回的用户全局唯一ID  
-	token : "XXXX"  
-}
+userId : "xxx",  //注册接口返回的用户全局唯一ID  
+token : "XXXX"  
 </pre></code>
 response-data:  
 <pre><code>
@@ -161,10 +153,8 @@ url: /doing/fit/list
 method: GET  
 request-param:  
 <pre><code>
-{  
-	doingId: "xx"  
-	token : "XXXX"  
-}
+doingId: "xx"  
+token : "XXXX"  
 </pre></code>
 response-data:  
 <pre><code>
