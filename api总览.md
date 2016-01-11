@@ -57,6 +57,8 @@ request-data:
 <pre><code>
 userId : "xxx",  //注册接口返回的用户全局唯一ID  
 message : "xxxx",   //状态内容，用aes加密  
+device : "iphone5s",
+position : "北京市",
 token : "XXXX",  
 imgCount : 2, //状态的图片数量  
 img1 : ..  
