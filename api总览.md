@@ -5,16 +5,14 @@ url:/do/gi
 method:POST  
 request-data:  
 <pre><code>
-{  
-   imgFile :   // 用户上传头像文件的流
-   imgSelect :  int //用户选择预设的头像，用数字做头像的标号
-   data : {    // 整个data的json进行aes加密对加密的byte生成base64
-        nickName : "xxx",   
-        sex : 0|1,   //0-女， 1-男  
-        age : 21,  
-        occupation : "xxx"  
-        deviceCode : "xxx" //设备相关信息算出的md5  
-    }
+imgFile :   // 用户上传头像文件的流
+imgSelect :  int //用户选择预设的头像，用数字做头像的标号
+data : {    // 整个data的json进行aes加密对加密的byte生成base64
+    nickName : "xxx",   
+    sex : 0|1,   //0-女， 1-男  
+    age : 21,  
+    occupation : "xxx"  
+    deviceCode : "xxx" //设备相关信息算出的md5  
 }
 </pre></code>
 response-data:  
