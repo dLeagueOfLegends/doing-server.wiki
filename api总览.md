@@ -31,11 +31,13 @@ response-data:
 </pre></code>
 + **2.  用户重新获取token（用aes加密）：**  
 url:/do/ke  
-method:POST  
+method:GET  
 request-data:  
 <pre><code>
-userId : "xxx",  //注册接口返回的用户全局唯一ID  
-password : "xxx",  //注册接口返回的用户全局唯一ID对应的密码  
+data: {  
+    userId : "xxx",  //注册接口返回的用户全局唯一ID  
+    password : "xxx",  //注册接口返回的用户全局唯一ID对应的密码  
+}  
 </pre></code>
 response-data:  
 <pre><code>
