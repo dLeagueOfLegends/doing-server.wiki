@@ -123,6 +123,8 @@ request-param:
 <pre><code>
 userId : "xxx",  //注册接口返回的用户全局唯一ID  
 token : "XXXX"  
+page: 1 //当前页
+pageSize: 10 
 </pre></code>
 response-data:  
 <pre><code>
@@ -160,6 +162,8 @@ request-param:
 <pre><code>
 doingId: "xx"  
 token : "XXXX"  
+page: 1 //当前页
+pageSize: 10 
 </pre></code>
 response-data:  
 <pre><code>
