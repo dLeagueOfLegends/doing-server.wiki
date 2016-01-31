@@ -189,3 +189,56 @@ response-data:
 	statusText : "ok"  
 }
 </pre></code>
++ **8. 发表评论：**  
+url: /comment/pub  
+method: POST
+request-param:  
+<pre><code>
+doingId: "xx"  
+token : "XXXX"  
+userId: userId  
+message: "" //评论的内容  
+</pre></code>
+response-data:  
+<pre><code>
+{  
+	status : 200    
+	data : {  	
+	}  
+	statusText : "ok"  
+}
+</pre></code>
++ **9. 获取评论列表：**  
+url: /comment/pub  
+method: POST
+request-param:  
+<pre><code>
+doingId: "xx"  
+token: "XXXX"  
+page: 1  
+pageSize: 10  
+</pre></code>
+response-data:  
+<pre><code>
+{  
+	status : 200    
+	data : {  
+		allCount: '' //所有状态的总数,主要考虑到做成翻页  
+		list: [  
+			{  
+				user: {  //该状态所属的用户的用户信息  
+					userId: 'xxx', //该状态所属的用户id  
+					nickName: 'xxx', //该状态所属的用户名  
+					sex : 0|1,   //0-女， 1-男  
+					age : 21,  
+					occupation : "xxx"  
+				},  
+				message : "xxxx",   //评论内容  
+				publishTime: "xx" //发布时间 
+			},  
+			.....  
+		]  
+	}  
+	statusText : "ok"  
+}
+</pre></code>
