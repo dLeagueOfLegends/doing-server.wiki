@@ -209,8 +209,8 @@ response-data:
 }
 </pre></code>
 + **9. 获取评论列表：**  
-url: /comment/pub  
-method: POST
+url: /comment/list 
+method: GET
 request-param:  
 <pre><code>
 doingId: "xx"  
