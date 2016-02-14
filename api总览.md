@@ -143,6 +143,7 @@ response-data:
 					age : 21,  
 					occupation : "xxx"  
 				},  
+                                doingId : 123, //状态的id  
 				message : "xxxx",   //状态内容，用aes加密  
 				device : "iphone", //用户发布消息的手机设备  
 				position : "xxx", //用户位置  
@@ -185,6 +186,7 @@ response-data:
 					age : 21,  
 					occupation : "xxx"  
 				},  
+                                doingId : 123, //状态的id  
 				message : "xxxx",   //状态内容，用aes加密  
 				doingId: "xx" //该状态的id  
 			},  
