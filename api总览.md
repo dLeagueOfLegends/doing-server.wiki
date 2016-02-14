@@ -88,6 +88,7 @@ response-data:
 	status : 200    
 	data : {  
 		nickName : "xxx",  
+                icon : "http://xxx", //用户头像的url  
 		sex : 0|1,   //0-女， 1-男  
 		age : 21,  
 		occupation : "xxx"  
@@ -137,6 +138,7 @@ response-data:
 				user: {  //该状态所属的用户的用户信息  
 					userId: 'xxx', //该状态所属的用户id  
 					nickName: 'xxx', //该状态所属的用户名  
+                                        icon : "http://xxx", //用户头像的url  
 					sex : 0|1,   //0-女， 1-男  
 					age : 21,  
 					occupation : "xxx"  
@@ -144,6 +146,8 @@ response-data:
 				message : "xxxx",   //状态内容，用aes加密  
 				device : "iphone", //用户发布消息的手机设备  
 				position : "xxx", //用户位置  
+                                publicTime : 123453556, //状态发布的时间戳  
+                                commentCount : 1, //该状态的评论数  
 				imgCount : 2 , //上传的图片数量  
 				imgList: [  
 					url1, url2 ... //图片的地址列表  
@@ -176,6 +180,7 @@ response-data:
 				user: {  //该状态所属的用户的用户信息  
 					userId: 'xxx', //该状态所属的用户id  
 					nickName: 'xxx', //该状态所属的用户名  
+                                        icon : "http://xxx", //用户头像的url  
 					sex : 0|1,   //0-女， 1-男  
 					age : 21,  
 					occupation : "xxx"  
